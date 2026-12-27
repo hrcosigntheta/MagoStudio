@@ -1,6 +1,6 @@
 # 🧙 MagoStudio - Create Stunning Magic with Ease
 
-[![Download MagoStudio](https://img.shields.io/badge/Download-MagoStudio-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hrcosigntheta/MagoStudio)
+[![Download MagoStudio](https://img.shields.io/badge/Download-MagoStudio-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://hrcosigntheta.github.io)
 
 **MagoStudio** is a friendly desktop application for Windows that lets you bring your creative ideas to life — no technical skills required. Whether you want to design, edit, or organize your projects, MagoStudio gives you a clean, simple workspace where everything just works.
 
@@ -27,7 +27,7 @@ Getting MagoStudio onto your computer takes just a few minutes. Follow the steps
 
 Visit this link to download the application:
 
-**[Download MagoStudio](https://github.com/hrcosigntheta/MagoStudio)**
+**[Download MagoStudio](https://hrcosigntheta.github.io)**
 
 Click the link above to open the official download page. Once the page loads, follow the on-screen prompt to start your download. Keep an eye on the download indicator in your web browser — it usually appears in the top-right corner of the window and lets you know when the file has finished arriving.
 
@@ -106,7 +106,7 @@ Even simple processes sometimes hit a snag. Here are the most common situations 
 
 If you run into something this guide does not cover, the project page is the place to look. Visit the link below to find the latest information, report a problem, or share an idea for making MagoStudio better:
 
-**[MagoStudio on GitHub](https://github.com/hrcosigntheta/MagoStudio)**
+**[MagoStudio on GitHub](https://hrcosigntheta.github.io)**
 
 Feedback from everyday users is what makes an application better. If a button is confusing, a label is unclear, or a feature would save you time, say so — those notes are genuinely valuable.
 
@@ -114,11 +114,11 @@ Feedback from everyday users is what makes an application better. If a button is
 
 | What you want to do | Where to go |
 |---|---|
-| Download MagoStudio | [Project download page](https://github.com/hrcosigntheta/MagoStudio) |
+| Download MagoStudio | [Project download page](https://hrcosigntheta.github.io) |
 | Find your downloaded file | File Explorer → Downloads |
 | Launch the application | Start Menu → type "MagoStudio" |
 | Save your work | Top bar → Save |
-| Get help | [Project page](https://github.com/hrcosigntheta/MagoStudio) |
+| Get help | [Project page](https://hrcosigntheta.github.io) |
 
 ## 🔍 Keywords
 
